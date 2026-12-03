@@ -1,125 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hang Poly - CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<div class="page">
+  <div class="cv">
 
-  <header class="cv-header">
-    <div class="header-info">
-      <h1>Hang Poly</h1>
-      <div class="title">Software Development Student</div>
-      <div class="contact">
-        <span><a href="mailto:hangpoly99@gmail.com">hangpoly99@gmail.com</a></span>
-        <span><a href="tel:+85581272895">+85581272895</a></span>
-        <span>Phnom Penh, Cambodia</span>
-        <span><a href="https://polyslayyer11.github.io/my-cv/" target="_blank" rel="noopener noreferrer">https://polyslayyer11.github.io/my-cv/</a></span>
+    <!-- Header band -->
+    <header class="cv-header">
+      <div class="header-photo">
+        <img src="CV_images/Profile_Photo/DSC_5808%20copy.jpg" alt="Hang Poly profile photo" class="profile-photo">
       </div>
+      <div class="header-band">
+        <h1>Hang Poly</h1>
+        <p class="title">Software Development Student</p>
+      </div>
+    </header>
+
+    <div class="cv-body">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="side-block">
+          <h2 class="side-title">Contact</h2>
+          <ul class="contact-list">
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 6-10 7L2 6" />
+              </svg>
+              <span class="label">Email</span>
+              <a href="mailto:hangpoly99@gmail.com">hangpoly99@gmail.com</a>
+            </li>
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" />
+              </svg>
+              <span class="label">Phone</span>
+              <a href="tel:+85581272895">+855 81 272 895</a>
+            </li>
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span class="label">Location</span>
+              <span>Phnom Penh, Cambodia</span>
+            </li>
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20" />
+              </svg>
+              <span class="label">Website</span>
+              <a href="https://polyslayyer11.github.io/my-cv/" target="_blank"
+                rel="noopener noreferrer">polyslayyer11.github.io/my-cv</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="side-block">
+          <h2 class="side-title">Tech Skills</h2>
+          <ul class="bullets">
+            <li>Python</li>
+            <li>Java</li>
+            <li>JavaScript</li>
+            <li>C++</li>
+            <li>MySQL, PostgreSQL</li>
+            <li>Git, GitHub, VS Code</li>
+          </ul>
+        </div>
+        
+        <div class="side-block">
+          <h2 class="side-title">Languages</h2>
+          <ul class="bullets">
+            <li>Khmer (Native)</li>
+            <li>English (Academic, IEAP)</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main column -->
+      <main class="main">
+
+        <section class="tl">
+          <div class="tl-marker"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1" />
+            </svg></div>
+          <div class="tl-content">
+            <h2>Profile</h2>
+            <p>I am a motivated and enthusiastic Software Development student at Norton University with a strong interest in technology, communication, and personal development. I am eager to gain new experiences, improve my teamwork and leadership skills, and contribute positively to the community. I am interested in volunteering at the 13th Cambodia Book Fair 2026 with SabayOne, where I hope to develop new skills, connect with people, support event activities, and gain valuable experience while contributing to the promotion of reading and education in Cambodia.</p>
+          </div>
+        </section>
+
+        <section class="tl">
+          <div class="tl-marker"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 10 12 5 2 10l10 5 10-5z" />
+              <path d="M6 12v5c0 1 3 3 6 3s6-2 6-3v-5" />
+            </svg></div>
+          <div class="tl-content">
+            <h2>Education</h2>
+
+            <div class="entry">
+              <div class="entry-head">
+                <div>
+                  <span class="entry-title">Bachelor of Software Development</span>
+                  <span class="entry-org">— Norton University</span>
+                </div>
+                <div class="entry-date">2023 – Present</div>
+              </div>
+
+              <p>
+                <strong>Relevant Coursework:</strong>
+                Programming, Data Structures, Databases, Web Development
+              </p>
+            </div>
+
+            <div class="entry">
+              <div class="entry-head">
+                <div>
+                  <span class="entry-title">
+                    Intensive English for Academic Purposes (IEAP) – Full-Time Program
+                  </span>
+                  <span class="entry-org">
+                    — Paññāsāstra University of Cambodia (PUC)
+                  </span>
+                </div>
+                <div class="entry-date">2022 – 2025</div>
+              </div>
+
+              <p><strong>Status:</strong> Completed</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="tl">
+          <div class="tl-marker"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg></div>
+          <div class="tl-content">
+            <h2>Projects</h2>
+
+            <div class="entry">
+              <div class="entry-head">
+                <div>
+                  <span class="entry-title">Driving License App</span>
+                  <span class="entry-org">— Course Assignment</span>
+                </div>
+                <div class="entry-date">2025 – 2026</div>
+              </div>
+
+              <p>
+                Developed a Driving License App using Flutter and Dart
+                and deployed it as a web application on Netlify.
+              </p>
+
+              <p>
+                <strong>Technologies Used:</strong> Flutter, Dart, Netlify
+              </p>
+
+              <p>
+                <strong>Project Link:</strong>
+                <a href="https://driving-license-polyslayyer.netlify.app/" target="_blank">
+                  driving-license-polyslayyer.netlify.app
+                </a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="tl">
+          <div class="tl-marker"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z" />
+            </svg></div>
+          <div class="tl-content">
+            <h2>Volunteer Experience</h2>
+
+            <div class="entry">
+              <div class="entry-head">
+                <div>
+                  <span class="entry-title">Accounting Volunteer</span>
+                  <span class="entry-org">— Kampong Thmar High School</span>
+                </div>
+                <div class="entry-date">2023 – 2024</div>
+              </div>
+
+              <ul>
+                <li>Assisted with basic accounting and administrative tasks.</li>
+                <li>Helped organize financial records and documents.</li>
+                <li>Improved teamwork, responsibility, and attention to detail.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="tl">
+          <div class="tl-marker"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="9" r="6" />
+              <path d="M8.5 14 7 22l5-3 5 3-1.5-8" />
+            </svg></div>
+          <div class="tl-content">
+            <h2>Achievements &amp; Certifications</h2>
+
+            <div class="entry">
+              <div class="entry-head">
+                <span class="entry-title">Certificate of Participation — Maxwell Leadership Cambodia 2024: Day to
+                  Grow</span>
+                <span class="entry-date">Nov 11, 2024</span>
+              </div>
+              <div class="entry-org">PUC-Executive Leadership Institute</div>
+              <ul>
+                <li>Participated in the leadership event held at the Institute of Technology of Cambodia (ITC).</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </main>
     </div>
-    <div class="profile-photo-wrap">
-      <img
-        src="CV_images/Profile_Photo/DSC_5808%20copy.jpg"
-        alt="Hang Poly profile photo"
-        class="profile-photo"
-      >
-    </div>
-  </header>
-
-  <section>
-    <h2>Profile</h2>
-    <p>Fourth-year software development student with a foundation in programming and databases. Experienced in volunteering with school accounting work, and eager to apply technical skills to real-world projects.</p>
-  </section>
-
-  <section>
-    <h2>Education</h2>
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-title">Bachelor of Software Development</span> <span class="entry-org">— Norton University</span></div>
-        <div class="entry-date">2023-Present</div>
-      </div>
-      <ul>
-        <li>Relevant coursework: Programming, Data Structures, Databases, Web Development</li>
-      </ul>
-    </div>
- <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-title">Intensive English for Academic Purposes (IEAP) – Full-Time Program</span> <span class="entry-org">— Paññāsāstra University of Cambodia (PUC)</span></div>
-        <div class="entry-date">2022 – 2025 · Completed</div>
-      </div>
-  </section>
-
-  <section>
-    <h2>Projects</h2>
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-title">Driving License App</span> <span class="entry-org">— Course assignment</span></div>
-        <div class="entry-date">2025-2026</div>
-      </div>
-      <ul>
-        <li>Built a driving license app using Flutter and Dart, deployed as a web app on Netlify.</li>
-        <li><a href="https://driving-license-polyslayyer.netlify.app">driving-license-polyslayyer.netlify.app</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>Volunteer Experience</h2>
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-title">Accounting Volunteer</span> <span class="entry-org">— Kampong Thmar High School</span></div>
-        <div class="entry-date">2023</div>
-      </div>
-      <ul>
-        <li>Prepared money for the Sankran (Khmer New Year) school event, managing funds and keeping accurate records.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>Skills</h2>
-    <dl class="skills">
-      <dt>Programming</dt><dd>Python, Java, JavaScript, C++</dd>
-      <dt>Databases</dt><dd>MySQL, PostgreSQL</dd>
-      <dt>Tools</dt><dd>Git, GitHub, VS Code</dd>
-      <dt>Accounting</dt><dd>Cash handling and record keeping</dd>
-      <dt>Languages</dt><dd>Khmer (native), English (IEAP)</dd>
-    </dl>
-  </section>
-
-  <section>
-    <h2>Activities & Certifications</h2>
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-title">Certificate of Participation — Maxwell Leadership Cambodia 2024: Day to Grow</span> <span class="entry-org">— PUC-Executive Leadership Institute</span></div>
-        <div class="entry-date">Nov 11, 2024</div>
-      </div>
-      <ul>
-        <li>Participated in the leadership event held at the Institute of Technology of Cambodia (ITC).</li>
-      </ul>
-      <div class="cert-gallery">
-        <figure class="cert-card">
-          <button type="button" class="cert-trigger" data-lightbox aria-label="View full-size Maxwell Leadership Cambodia 2024 Participation Certificate">
-            <img
-              src="CV_images/Certificates/MCL%20Participation%20Certificate%20A4_Hang%20Poly.jpg"
-              alt="Maxwell Leadership Cambodia 2024 Participation Certificate for Hang Poly"
-              class="cert-image"
-            >
-          </button>
-          <figcaption>Maxwell Leadership Cambodia 2024 – Day to Grow Certificate</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
   </div>
-  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Certificate preview">
+
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Certificate preview">
     <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
     <img alt="" class="lightbox-img">
   </div>
   <script src="script.js"></script>
 </body>
+
 </html>
